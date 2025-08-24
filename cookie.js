@@ -210,7 +210,7 @@ geoConfig: {
        accept: {
     background: '#719430 !important',
     color: '#ffffff !important',
-    border: '1px solid #1177d0 !important',
+    border: '1px solid #719430 !important',
     hover: {
         background: '#719430 !important',
         color: '#ffffff !important',
@@ -230,22 +230,22 @@ geoConfig: {
         },
         
         adjust: {
-        background: '#719430 !important',
+        background: '#f8f9fa !important',
         color: '#333333 !important',
         border: '1px solid #e0e0e0 !important',
         hover: {
-            background: '#719430 !important',
+            background: '#f8f9fa !important',
             color: '#333333 !important',
             transform: 'translateY(-1px) !important'
         }
         },
         
         save: {
-        background: '#719430 !important',
+        background: '#f8f9fa !important',
         color: '#333333 !important',
         border: '1px solid #e0e0e0 !important',
         hover: {
-            background: '#719430 !important',
+            background: '#f8f9fa !important',
             color: '#333333 !important',
             transform: 'translateY(-1px) !important'
         }
@@ -849,8 +849,8 @@ const translations = {
         description: "Wir verwenden Cookies, um Ihr Surferlebnis zu verbessern, personalisierte Anzeigen oder Inhalte bereitzustellen und unseren Datenverkehr zu analysieren. Wenn Sie auf \"Alle akzeptieren\" klicken, erklären Sie sich mit der Verwendung von Cookies einverstanden.",
         privacy: "Datenschutzrichtlinie",
         customize: "Anpassen",
-        reject: "Alle ablehnen",
-        accept: "Alle akzeptieren",
+        reject: "Ablehnen",
+        accept: "Akzeptieren",
         essential: "Essenzielle Cookies",
         essentialDesc: "Für Website-Funktionalität",
         analytics: "Analytics-Cookies",
